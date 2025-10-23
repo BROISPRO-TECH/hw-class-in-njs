@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Football Legends</title>
+    <html lang="en">
+    <meta charset="UTF-8">
+<img width ="300" height ="300" src="https://i.redd.it/wd8zcv2v11841.jpg" alt="">
+
+
+    </head>
+
+<body>
+    <h2>Top goalscorers of football</h2>
+    <p>Remember the legends of the game.</p>
+    <p>Cristiano Ronaldo and Lionel Messi are the top goalscorers in football history.</p>
+    <p id="details"></p>
+    <script>
+        class Footballers {
+            constructor(name, goals) {
+                this.name = name;
+                this.goals = goals;
+            }
+            present() {
+                return 'I am ' + this.name + ' and I have scored ' + this.goals + ' goals.';
+            }
+        }
+        class Model extends Footballers {
+            constructor(name, goals, club) {
+                super(name, goals);
+                this.club = club;
+            }
+            show() {
+                return this.present() + ', I play for ' + this.club + '.';
+            }
+        }
+        let myFootballer1 = new Model("Cristiano Ronaldo", 800, "Al Nassr");
+        document.getElementById("details").innerHTML = myFootballer1.show();
+        let myFootballer2 = new Model("Lionel Messi", 780, "Inter Miami");
+        document.getElementById("details").innerHTML += '<br>' + myFootballer2.show();
+        let myFootballer3 = new Model("Pele", 767, "Retired");
+        document.getElementById("details").innerHTML += '<br>' + myFootballer3.show();
+        let myFootballer4 = new Model("Romario", 772, "Retired");
+        document.getElementById("details").innerHTML += '<br>' + myFootballer4.show();
+let myFootballer5 = new Model("Ferenc Puskas", 746, "Retired");
+        document.getElementById("details").innerHTML += '<br>' + myFootballer5.show();
+    </script>
+</body>
+
+</html>
